@@ -87,7 +87,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "jest-preset-angular": "^17.0.3",
     "npm-check-updates": "^23.1.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "start-server-and-test": "^3.0.13",
     "tar": "^8.0.4",
     "ts-jest": "^29.4.15",
