@@ -90,7 +90,7 @@
     "prettier": "^3.10.3",
     "start-server-and-test": "^3.0.13",
     "tar": "^8.1.8",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.3"
   },
